@@ -1,42 +1,22 @@
-### Hi there <a href="https://www.gautamkrishnar.com/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></a>
+# Berkay Berat Sönmez
 
+Full stack software engineer with 3+ years of professional experience on a logistics platform used in 7 countries. I build C#/.NET microservices and Angular applications.
 
+**Backend:** C#, .NET Core, ASP.NET Core, Microservices, Apache Kafka, LINQ  
+**Data:** MongoDB, Redis  
+**Frontend:** Angular, TypeScript, RxJS  
+**Also:** JavaScript, Python, Docker (personal projects)
 
-- 🔭 I am actively working on various projects.
-- 🌱 I’m currently working on .Net, C#, HTML, CSS, TypeScript, JavaScript
-- 📫 How to reach me: berkayberatsonmez@gmail.com or you can reach me through my social media accounts.
- 
-✨&nbsp;&nbsp;About&nbsp;Me
-  <br/>
- 
- I have always been interested in technology. I have been intertwined with computers for many years and thinking about how all those lines of code work, and how all these processes happen, made me more curious about this subject. With this sense of curiosity and learning, I chose this department and the more I learned, the more I liked it, and the more I wondered. I am enthusiastic about doing new studies in this field and improving myself. I am actively working on various projects.  I’m currently working on .Net, C#, HTML, CSS, TypeScript, JavaScript.I am a self-improving and knowledge-hungry person. I am open to new opportunities.
+## Projects
 
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Pythia](https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai) | Dream interpretation, tarot and horoscope app that uses an OpenAI language model. On the App Store and Google Play. | ASP.NET Core 8, MongoDB, Firebase Cloud Functions, Flutter |
+| [Conveyor Sort](https://bbslabs.app) | Color sorting puzzle game for Android and iPhone. | Flutter, Flame |
+| [berkayberatsonmez.com](https://berkayberatsonmez.com) | My portfolio website. | Angular, ASP.NET Core, MongoDB, Docker, AWS |
 
-# 📊 GitHub Stats:
+More of my apps: [bbslabs.app](https://bbslabs.app). Most of the source code is in private repositories.
 
-<div style="width: 800px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=berkayberatsonmez&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" style="width: 448px">
+## Contact
 
-
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berkayberatsonmez&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" style="width: 352px">
-</div><br/>
-
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=berkayberatsonmez&theme=gotham&hide_border=true&card_width=800)<br/>
-
-
-🛠️&nbsp;&nbsp;Languages&nbsp;and&nbsp;Tools
-  <br/>
-  <p align="left">  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/index.php" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>  <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <a href="https://www.typescriptlang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
- 
- 🔗 **Connect with me**
-
-LinkedIn Profile:
-<a href="https://linkedin.com/in/berkay-berat-sönmez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gautamkrishnar" height="30" width="40" /></a>
----
-[![](https://visitcount.itsvg.in/api?id=berkayberatsonmez&icon=6&color=3)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-![snake gif](https://github.com/berkayberatsonmez/berkayberatsonmez/blob/output/github-contribution-grid-snake.gif)
+[LinkedIn](https://www.linkedin.com/in/berkayberatsonmez) | [Website](https://berkayberatsonmez.com) | berkayberatsonmez@gmail.com
